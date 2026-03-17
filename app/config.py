@@ -1,0 +1,10 @@
+NLI_MODEL_NAME = "roberta-large-mnli"
+EMBEDDING_MODEL_NAME = "sentence-transformers/all-mpnet-base-v2"
+
+# Tuned weights from FEVER experiments
+NLI_WEIGHT = 0.60
+SIMILARITY_WEIGHT = 0.40
+SUPPORTED_THRESHOLD = 0.30
+
+LABEL_SUPPORTED = "SUPPORTED"
+LABEL_NOT_SUPPORTED = "NOT_SUPPORTED"
